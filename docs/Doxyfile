@@ -841,7 +841,7 @@ INPUT                  = README.md \
                          docs/assembly/assembly.md \
                          docs/assembly/bill-of-materials.md \
                          docs/assembly/cables.md \
-                         docs/environments.md \
+                         docs/gym-environments.md \
                          docs/observations.md \
                          docs/kinematics.md \
                          docs/spines.md \
@@ -1258,7 +1258,7 @@ HTML_EXTRA_STYLESHEET  = docs/css/doxygen-awesome.css \
 # files will be copied as-is; there are no commands or markers available.
 # This tag requires that the tag GENERATE_HTML is set to YES.
 
-HTML_EXTRA_FILES       =
+HTML_EXTRA_FILES       = docs/redirects/sensors.html
 
 # The HTML_COLORSTYLE tag is used to specify the color theme for the HTML output.
 # When using Doxygen versions 1.9.5 and later, this setting is required when using

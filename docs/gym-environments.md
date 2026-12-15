@@ -1,4 +1,4 @@
-# Environments {#environments}
+# Gym environments {#gym-environments}
 
 [TOC]
 
