@@ -56,6 +56,7 @@ upload: build  ## upload built targets to the Raspberry Pi
 		--exclude .pixi \
 		--exclude .pytest_cache \
 		--exclude .ruff_cache \
+		--exclude .venv \
 		--exclude __pycache__ \
 		--exclude bazel-$(CURDIR_NAME) \
 		--exclude bazel-out/ \
